@@ -3,7 +3,7 @@
 Repositório com meus certificados e comprovantes de formação, organizados por área.
 
 **Ulisses Kikuchi** · Estudante de Análise e Desenvolvimento de Sistemas (FATEC SJC)
-📫 [LinkedIn](https://www.linkedin.com/in/ulisses-kikuchi/) · u.soutokikuchi@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ulisses-kikuchi/) · u.soutokikuchi@gmail.com
 
 ## 📚 Índice
 
